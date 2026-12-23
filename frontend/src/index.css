@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-image:
+      radial-gradient(circle at 0% 0%, rgba(16, 185, 129, 0.08), transparent 38%),
+      radial-gradient(circle at 100% 10%, rgba(245, 158, 11, 0.07), transparent 32%);
+    background-attachment: fixed;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, #ebf2ed 25%, #f6faf7 50%, #ebf2ed 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite ease-in-out;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #eff5f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #c2d6c9;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #98b8a4;
+}
